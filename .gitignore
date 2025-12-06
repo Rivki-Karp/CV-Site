@@ -1,0 +1,60 @@
+###########################
+# .NET Core / Visual Studio
+###########################
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.suo
+.vs/
+.vscode/
+
+# Package files
+*.nupkg
+*.snk
+[Pp]ackages/
+/lib/
+/dist/
+
+# Logs and Secret files
+*.log
+*.user
+appsettings.Development.json # לעיתים מכיל סודות, רצוי לנהל ב-User Secrets
+UserSecrets.xml
+
+# Test results
+TestResults/
+*.trx
+
+# Visual Studio Code files (if used)
+.vscode/
+
+###########################
+# Node.js / React Frontend
+###########################
+
+# Dependencies
+/node_modules
+/package-lock.json
+/yarn.lock
+
+# Build/Dist folders for Frontend
+/dist
+/build
+/out
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite / other frontend tools
+.vite/

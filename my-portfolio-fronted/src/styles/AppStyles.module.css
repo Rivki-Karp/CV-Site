@@ -1,0 +1,101 @@
+/* src/styles/AppStyles.module.css */
+
+/* --- קבועי עיצוב (Custom Properties) --- */
+:root {
+    --color-primary: #007bff;
+    --color-secondary: #6c757d;
+    --color-background: #f8f9fa;
+    --color-surface: #ffffff;
+    --color-text: #343a40;
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 24px;
+    --shadow-subtle: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* --- עיצובים כלליים --- */
+.mainContainer {
+    padding: var(--spacing-large);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: sans-serif;
+    min-height: 100vh; /* מתיחה לגובה מלא */
+}
+
+.heading {
+    color: var(--color-text);
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 4px;
+    margin-bottom: var(--spacing-large);
+}
+
+/* --- עיצובים מודולריים (כרטיסים) --- */
+.card {
+    background-color: var(--color-surface);
+    border-radius: 12px;
+    padding: var(--spacing-large);
+    box-shadow: var(--shadow-subtle);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: default;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- פריסה רספונסיבית (Grid/Flex) --- */
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-large);
+}
+
+/* --- טופס חיפוש רספונסיבי --- */
+.responsiveForm {
+    display: flex;
+    gap: var(--spacing-medium);
+    flex-wrap: wrap; 
+    align-items: center;
+    margin-bottom: var(--spacing-large);
+}
+
+/* --- אלמנטי טופס --- */
+.input {
+    padding: var(--spacing-small);
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    flex-grow: 1; 
+    font-size: 16px;
+}
+
+.button {
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 8px;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    min-width: 100px;
+}
+
+.button:hover {
+    background-color: var(--color-link);
+}
+
+/* עיצוב פנימי לכרטיס (סטטיסטיקות שפות) */
+.languageStat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-small);
+}
+
+.langBadge {
+    background-color: var(--color-background);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    border: 1px solid var(--color-secondary);
+}
